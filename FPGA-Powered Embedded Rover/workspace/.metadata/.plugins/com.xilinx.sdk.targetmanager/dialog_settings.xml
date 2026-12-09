@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item value="_ide/bitstream/system_wrapper.bit" key="final-bitFile"/>
+	<item value="false" key="final-partial_bit"/>
+	<item value="{&quot;cables&quot;:[{&quot;name&quot;:&quot;Digilent Zybo Z7 210351A6C9BFA&quot;,&quot;indexContextMap&quot;:{&quot;2&quot;:&quot;jsn-Zybo Z7-210351A6C9BFA-4ba00477-0&quot;,&quot;3&quot;:&quot;jsn-Zybo Z7-210351A6C9BFA-23727093-0&quot;}}]}" key="devices_info_Local"/>
+	<item value="" key="final-bmmFile"/>
+	<item value="false" key="final-skip_rev_check"/>
+	<item value="Auto Detect" key="final-device"/>
+	<item value="final" key="programfpga.sdxproject"/>
+	<item value="Local" key="final-target"/>
+</section>

@@ -1,0 +1,15 @@
+23:53:07 **** Build of configuration Debug for project app_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 49673 C:/Users/ojewell/Final-Project/workspace/platform/export/platform/platform.xpfm standalone_domain C:/Users/andreyd/Downloads/Final-Project/workspace/app_system/Debug/system.bif
+xpfm path is not valid
+    invoked from within
+"::tcf::eval -progress {apply {{msg} {puts $msg}}} {tcf_send_command tcfchan#0 xsdb eval s es {{::scw::generate_bif -xpfm C:/Users/ojewell/Final-Project/workspace/platform/export/platform/platform.xpfm -domains standalone_domain -bifpath C:/Users/andreyd/Downloads/Final-Project/workspace/app_system/Debug/system.bif}}}"
+    (procedure "::tcf::send_command" line 4)
+    invoked from within
+"tcf send_command $::xsdb::curchan xsdb eval s es [list "::scw::generate_bif $GENERATE_BIF_ARGS"]"
+    (file "C:/Xilinx/Vitis/2020.1\scripts\vitis\util\generate_system_bif.tcl" line 25)
+make: *** [makefile:38: package] Error 1
+
+23:53:07 Build Finished (took 786ms)
+

@@ -1,0 +1,427 @@
+!SESSION 2026-05-13 23:15:20.025 -----------------------------------------------
+eclipse.buildId=2020.1
+java.version=9.0.4
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+This is a continuation of log file C:\Users\andreyd\Downloads\Final-Project\workspace\.metadata\.bak_6.log
+Created Time: 2026-05-13 23:53:21.875
+
+!ENTRY org.eclipse.cdt.core 4 0 2026-05-13 23:53:21.875
+!MESSAGE Error
+!STACK 1
+org.eclipse.core.runtime.CoreException: Corrupted database: app.1778639838442.pdom
+	at org.eclipse.cdt.internal.core.pdom.db.Database.databaseCorruptionDetected(Database.java:318)
+	at org.eclipse.cdt.internal.core.pdom.db.Database.getChunk(Database.java:298)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:545)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:578)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:531)
+	at org.eclipse.cdt.internal.core.pdom.dom.PDOMLinkage.getBindingsViaCache(PDOMLinkage.java:408)
+	at org.eclipse.cdt.internal.core.pdom.PDOM.findBindings(PDOM.java:1390)
+	at org.eclipse.cdt.internal.core.pdom.PDOM.findBindings(PDOM.java:1380)
+	at org.eclipse.cdt.internal.core.index.CIndex.findBindings(CIndex.java:643)
+	at org.eclipse.cdt.internal.core.index.CIndex.findBindings(CIndex.java:504)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CScope.getBinding(CScope.java:285)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.lookup(CVisitor.java:1069)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.resolveBinding(CVisitor.java:854)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.createBinding(CVisitor.java:468)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTName.resolveBinding(CASTName.java:63)
+	at org.eclipse.cdt.internal.ui.editor.SemanticToken.getBinding(SemanticToken.java:47)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightings$ExternalSDKHighlighting.consumes(SemanticHighlightings.java:1549)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler$AbstractPositionCollector.visitNode(SemanticHighlightingReconciler.java:233)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler$AbstractPositionCollector.visit(SemanticHighlightingReconciler.java:195)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTName.accept(CASTName.java:129)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTTypedefNameSpecifier.accept(CASTTypedefNameSpecifier.java:76)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTSimpleDeclaration.accept(CASTSimpleDeclaration.java:99)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTDeclarationStatement.accept(CASTDeclarationStatement.java:77)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTCompoundStatement.accept(CASTCompoundStatement.java:81)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTFunctionDefinition.accept(CASTFunctionDefinition.java:133)
+	at org.eclipse.cdt.internal.core.dom.parser.ASTTranslationUnit.accept(ASTTranslationUnit.java:275)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler.reconcilePositions(SemanticHighlightingReconciler.java:448)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:413)
+	at org.eclipse.cdt.internal.ui.editor.CEditor.reconciled(CEditor.java:3105)
+	at org.eclipse.cdt.internal.ui.text.CReconcilingStrategy.reconcile(CReconcilingStrategy.java:99)
+	at org.eclipse.cdt.internal.ui.text.CReconcilingStrategy.reconcile(CReconcilingStrategy.java:63)
+	at org.eclipse.cdt.internal.ui.text.CompositeReconcilingStrategy.reconcile(CompositeReconcilingStrategy.java:87)
+	at org.eclipse.cdt.internal.ui.text.CCompositeReconcilingStrategy.reconcile(CCompositeReconcilingStrategy.java:90)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.process(MonoReconciler.java:73)
+	at org.eclipse.cdt.internal.ui.text.CReconciler.process(CReconciler.java:349)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:207)
+!SUBENTRY 1 org.eclipse.cdt.core 4 0 2026-05-13 23:53:21.875
+!MESSAGE Corrupted database: app.1778639838442.pdom
+
+!ENTRY org.eclipse.cdt.core 4 0 2026-05-13 23:53:21.875
+!MESSAGE Error
+!STACK 1
+org.eclipse.core.runtime.CoreException: Corrupted database: app.1778639838442.pdom
+	at org.eclipse.cdt.internal.core.pdom.db.Database.databaseCorruptionDetected(Database.java:318)
+	at org.eclipse.cdt.internal.core.pdom.db.Database.getChunk(Database.java:298)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:545)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:578)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:531)
+	at org.eclipse.cdt.internal.core.pdom.dom.PDOMLinkage.getBindingsViaCache(PDOMLinkage.java:408)
+	at org.eclipse.cdt.internal.core.pdom.PDOM.findBindings(PDOM.java:1390)
+	at org.eclipse.cdt.internal.core.pdom.PDOM.findBindings(PDOM.java:1380)
+	at org.eclipse.cdt.internal.core.index.CIndex.findBindings(CIndex.java:643)
+	at org.eclipse.cdt.internal.core.index.CIndex.findBindings(CIndex.java:504)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CScope.getBinding(CScope.java:285)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.lookup(CVisitor.java:1069)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.resolveBinding(CVisitor.java:854)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.createBinding(CVisitor.java:468)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTName.resolveBinding(CASTName.java:63)
+	at org.eclipse.cdt.internal.ui.editor.SemanticToken.getBinding(SemanticToken.java:47)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightings$ExternalSDKHighlighting.consumes(SemanticHighlightings.java:1549)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler$AbstractPositionCollector.visitNode(SemanticHighlightingReconciler.java:233)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler$AbstractPositionCollector.visit(SemanticHighlightingReconciler.java:195)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTName.accept(CASTName.java:129)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTTypedefNameSpecifier.accept(CASTTypedefNameSpecifier.java:76)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTSimpleDeclaration.accept(CASTSimpleDeclaration.java:99)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTDeclarationStatement.accept(CASTDeclarationStatement.java:77)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTCompoundStatement.accept(CASTCompoundStatement.java:81)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTFunctionDefinition.accept(CASTFunctionDefinition.java:133)
+	at org.eclipse.cdt.internal.core.dom.parser.ASTTranslationUnit.accept(ASTTranslationUnit.java:275)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler.reconcilePositions(SemanticHighlightingReconciler.java:448)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:413)
+	at org.eclipse.cdt.internal.ui.editor.CEditor.reconciled(CEditor.java:3105)
+	at org.eclipse.cdt.internal.ui.text.CReconcilingStrategy.reconcile(CReconcilingStrategy.java:99)
+	at org.eclipse.cdt.internal.ui.text.CReconcilingStrategy.reconcile(CReconcilingStrategy.java:63)
+	at org.eclipse.cdt.internal.ui.text.CompositeReconcilingStrategy.reconcile(CompositeReconcilingStrategy.java:87)
+	at org.eclipse.cdt.internal.ui.text.CCompositeReconcilingStrategy.reconcile(CCompositeReconcilingStrategy.java:90)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.process(MonoReconciler.java:73)
+	at org.eclipse.cdt.internal.ui.text.CReconciler.process(CReconciler.java:349)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:207)
+!SUBENTRY 1 org.eclipse.cdt.core 4 0 2026-05-13 23:53:21.875
+!MESSAGE Corrupted database: app.1778639838442.pdom
+
+!ENTRY org.eclipse.cdt.core 4 0 2026-05-13 23:53:21.875
+!MESSAGE Error
+!STACK 1
+org.eclipse.core.runtime.CoreException: Corrupted database: app.1778639838442.pdom
+	at org.eclipse.cdt.internal.core.pdom.db.Database.databaseCorruptionDetected(Database.java:318)
+	at org.eclipse.cdt.internal.core.pdom.db.Database.getChunk(Database.java:298)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:545)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:578)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:531)
+	at org.eclipse.cdt.internal.core.pdom.dom.PDOMLinkage.getBindingsViaCache(PDOMLinkage.java:408)
+	at org.eclipse.cdt.internal.core.pdom.PDOM.findBindings(PDOM.java:1390)
+	at org.eclipse.cdt.internal.core.pdom.PDOM.findBindings(PDOM.java:1380)
+	at org.eclipse.cdt.internal.core.index.CIndex.findBindings(CIndex.java:643)
+	at org.eclipse.cdt.internal.core.index.CIndex.findBindings(CIndex.java:504)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CScope.getBinding(CScope.java:285)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.lookup(CVisitor.java:1069)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.resolveBinding(CVisitor.java:854)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.createBinding(CVisitor.java:468)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTName.resolveBinding(CASTName.java:63)
+	at org.eclipse.cdt.internal.ui.editor.SemanticToken.getBinding(SemanticToken.java:47)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightings$ExternalSDKHighlighting.consumes(SemanticHighlightings.java:1549)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler$AbstractPositionCollector.visitNode(SemanticHighlightingReconciler.java:233)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler$AbstractPositionCollector.visit(SemanticHighlightingReconciler.java:195)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTName.accept(CASTName.java:129)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTTypedefNameSpecifier.accept(CASTTypedefNameSpecifier.java:76)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTSimpleDeclaration.accept(CASTSimpleDeclaration.java:99)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTDeclarationStatement.accept(CASTDeclarationStatement.java:77)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTCompoundStatement.accept(CASTCompoundStatement.java:81)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTFunctionDefinition.accept(CASTFunctionDefinition.java:133)
+	at org.eclipse.cdt.internal.core.dom.parser.ASTTranslationUnit.accept(ASTTranslationUnit.java:275)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler.reconcilePositions(SemanticHighlightingReconciler.java:448)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:413)
+	at org.eclipse.cdt.internal.ui.editor.CEditor.reconciled(CEditor.java:3105)
+	at org.eclipse.cdt.internal.ui.text.CReconcilingStrategy.reconcile(CReconcilingStrategy.java:99)
+	at org.eclipse.cdt.internal.ui.text.CReconcilingStrategy.reconcile(CReconcilingStrategy.java:63)
+	at org.eclipse.cdt.internal.ui.text.CompositeReconcilingStrategy.reconcile(CompositeReconcilingStrategy.java:87)
+	at org.eclipse.cdt.internal.ui.text.CCompositeReconcilingStrategy.reconcile(CCompositeReconcilingStrategy.java:90)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.process(MonoReconciler.java:73)
+	at org.eclipse.cdt.internal.ui.text.CReconciler.process(CReconciler.java:349)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:207)
+!SUBENTRY 1 org.eclipse.cdt.core 4 0 2026-05-13 23:53:21.875
+!MESSAGE Corrupted database: app.1778639838442.pdom
+
+!ENTRY org.eclipse.cdt.core 4 0 2026-05-13 23:53:21.875
+!MESSAGE Error
+!STACK 1
+org.eclipse.core.runtime.CoreException: Corrupted database: app.1778639838442.pdom
+	at org.eclipse.cdt.internal.core.pdom.db.Database.databaseCorruptionDetected(Database.java:318)
+	at org.eclipse.cdt.internal.core.pdom.db.Database.getChunk(Database.java:298)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:545)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:578)
+	at org.eclipse.cdt.internal.core.pdom.db.BTree.accept(BTree.java:531)
+	at org.eclipse.cdt.internal.core.pdom.dom.PDOMLinkage.getBindingsViaCache(PDOMLinkage.java:408)
+	at org.eclipse.cdt.internal.core.pdom.PDOM.findBindings(PDOM.java:1390)
+	at org.eclipse.cdt.internal.core.pdom.PDOM.findBindings(PDOM.java:1380)
+	at org.eclipse.cdt.internal.core.index.CIndex.findBindings(CIndex.java:643)
+	at org.eclipse.cdt.internal.core.index.CIndex.findBindings(CIndex.java:504)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CScope.getBinding(CScope.java:285)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.lookup(CVisitor.java:1069)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.resolveBinding(CVisitor.java:854)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CVisitor.createBinding(CVisitor.java:468)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTName.resolveBinding(CASTName.java:63)
+	at org.eclipse.cdt.internal.ui.editor.SemanticToken.getBinding(SemanticToken.java:47)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightings$ExternalSDKHighlighting.consumes(SemanticHighlightings.java:1549)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler$AbstractPositionCollector.visitNode(SemanticHighlightingReconciler.java:233)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler$AbstractPositionCollector.visit(SemanticHighlightingReconciler.java:195)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTName.accept(CASTName.java:129)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTTypedefNameSpecifier.accept(CASTTypedefNameSpecifier.java:76)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTSimpleDeclaration.accept(CASTSimpleDeclaration.java:99)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTDeclarationStatement.accept(CASTDeclarationStatement.java:77)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTCompoundStatement.accept(CASTCompoundStatement.java:81)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTCompoundStatement.accept(CASTCompoundStatement.java:81)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTSwitchStatement.accept(CASTSwitchStatement.java:94)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTCompoundStatement.accept(CASTCompoundStatement.java:81)
+	at org.eclipse.cdt.internal.core.dom.parser.c.CASTFunctionDefinition.accept(CASTFunctionDefinition.java:133)
+	at org.eclipse.cdt.internal.core.dom.parser.ASTTranslationUnit.accept(ASTTranslationUnit.java:275)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler.reconcilePositions(SemanticHighlightingReconciler.java:448)
+	at org.eclipse.cdt.internal.ui.editor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:413)
+	at org.eclipse.cdt.internal.ui.editor.CEditor.reconciled(CEditor.java:3105)
+	at org.eclipse.cdt.internal.ui.text.CReconcilingStrategy.reconcile(CReconcilingStrategy.java:99)
+	at org.eclipse.cdt.internal.ui.text.CReconcilingStrategy.reconcile(CReconcilingStrategy.java:63)
+	at org.eclipse.cdt.internal.ui.text.CompositeReconcilingStrategy.reconcile(CompositeReconcilingStrategy.java:87)
+	at org.eclipse.cdt.internal.ui.text.CCompositeReconcilingStrategy.reconcile(CCompositeReconcilingStrategy.java:90)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.process(MonoReconciler.java:73)
+	at org.eclipse.cdt.internal.ui.text.CReconciler.process(CReconciler.java:349)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:207)
+!SUBENTRY 1 org.eclipse.cdt.core 4 0 2026-05-13 23:53:21.875
+!MESSAGE Corrupted database: app.1778639838442.pdom
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:02.666
+!MESSAGE XSCT Command: [disconnect tcfchan#4], Thread: Thread-317
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:02.684
+!MESSAGE XSCT command with result: [disconnect tcfchan#4], Result: [null, ]. Thread: Thread-317
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.688
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.688
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#6]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.688
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.697
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Zybo Z7 210351A6C9BFA]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.697
+!MESSAGE XSCT Command: [version -server], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.697
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2020.1]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.697
+!MESSAGE XSCT Command: [version], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.697
+!MESSAGE XSCT command with result: [version], Result: [null, xsct 2020.1
+SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.697
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.703
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Zybo Z7 210351A6C9BFA]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.703
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.703
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.703
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.703
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Zybo Z7 210351A6C9BFA]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.703
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.719
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.719
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.719
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Zybo Z7 210351A6C9BFA]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.719
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.719
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.719
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.719
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Zybo Z7 210351A6C9BFA]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.719
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.735
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.735
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.735
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Zybo Z7 210351A6C9BFA]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.735
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.751
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.751
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.751
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Zybo Z7 210351A6C9BFA]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.751
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.751
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.751
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Zybo Z7 210351A6C9BFA" && level == 0}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.767
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Zybo Z7 210351A6C9BFA" && level == 0}], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.767
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.767
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.783
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*"}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.783
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*"}], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.783
+!MESSAGE XSCT Command: [rst -system], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.974
+!MESSAGE XSCT command with result: [rst -system], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:03.988
+!MESSAGE XSCT Command: [after 3000], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:07.000
+!MESSAGE XSCT command with result: [after 3000], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:07.000
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:07.000
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Zybo Z7 210351A6C9BFA]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:07.000
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:07.016
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:07.016
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351A6C9BFA-23727093-0"}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:07.032
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351A6C9BFA" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351A6C9BFA-23727093-0"}], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:07.032
+!MESSAGE XSCT Command: [fpga -file C:/Users/andreyd/Downloads/Final-Project/workspace/app/_ide/bitstream/system_wrapper.bit], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.347
+!MESSAGE XSCT command with result: [fpga -file C:/Users/andreyd/Downloads/Final-Project/workspace/app/_ide/bitstream/system_wrapper.bit], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.375
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*"}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.387
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*"}], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.387
+!MESSAGE XSCT Command: [loadhw -hw C:/Users/andreyd/Downloads/Final-Project/workspace/platform/export/platform/hw/system_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.395
+!MESSAGE XSCT command with result: [loadhw -hw C:/Users/andreyd/Downloads/Final-Project/workspace/platform/export/platform/hw/system_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs], Result: [null, system_wrapper_0]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.395
+!MESSAGE XSCT Command: [configparams force-mem-access 1], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.395
+!MESSAGE XSCT command with result: [configparams force-mem-access 1], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.395
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*"}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.395
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*"}], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.395
+!MESSAGE XSCT Command: [source C:/Users/andreyd/Downloads/Final-Project/workspace/app/_ide/psinit/ps7_init.tcl], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.395
+!MESSAGE XSCT command with result: [source C:/Users/andreyd/Downloads/Final-Project/workspace/app/_ide/psinit/ps7_init.tcl], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.395
+!MESSAGE XSCT Command: [ps7_init], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.728
+!MESSAGE XSCT command with result: [ps7_init], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.728
+!MESSAGE XSCT Command: [ps7_post_config], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.739
+!MESSAGE XSCT command with result: [ps7_post_config], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.739
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "*A9*#0"}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.743
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "*A9*#0"}], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:09.743
+!MESSAGE XSCT Command: [dow C:/Users/andreyd/Downloads/Final-Project/workspace/app/Debug/app.elf], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:11.285
+!MESSAGE XSCT command with result: [dow C:/Users/andreyd/Downloads/Final-Project/workspace/app/Debug/app.elf], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:11.288
+!MESSAGE XSCT Command: [configparams force-mem-access 0], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:11.320
+!MESSAGE XSCT command with result: [configparams force-mem-access 0], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:11.368
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "*A9*#0"}], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:11.374
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "*A9*#0"}], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:11.374
+!MESSAGE XSCT Command: [con], Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-13 23:54:11.386
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-17: Launching Debugger_app-Default
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-14 00:03:10.395
+!MESSAGE XSCT Command: [disconnect tcfchan#6], Thread: Thread-367
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-14 00:03:10.399
+!MESSAGE XSCT command with result: [disconnect tcfchan#6], Result: [null, ]. Thread: Thread-367

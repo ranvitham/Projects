@@ -1,0 +1,21 @@
+#include "BT.h"
+
+
+PmodBT2 myDevice;
+
+
+void BT_init() {
+	BT2_Begin(&myDevice,
+			  BT2_GPIO_BASEADDR,
+			  BT2_UART_BASEADDR,
+			  BT2_UART_AXI_CLOCK_FREQ,
+			  115200);
+}
+
+int BT_send(u8 *Data, int nData) {
+	BT2_SendData(&myDevice, Data, nData);
+}
+
+int BT_recv(u8 *Data, int nData) {
+	BT2_RecvData(&myDevice, Data, nData);
+}

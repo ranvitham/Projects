@@ -1,0 +1,45 @@
+#include "platform.h"
+
+#include "xuartps.h"
+
+#include "xil_cache.h"
+
+
+#include <cstdint>
+#include <xil_io.h>
+#include <xil_types.h>
+
+#include "BT.h"
+#include "camera.hpp"
+
+
+
+
+
+using namespace digilent;
+
+int main()
+{
+	init_platform();
+
+	BT_init();
+	camera_init();
+
+
+
+   	u8 buf[1];
+   	int n = 0;
+
+   	while (1) {
+   		n = BT_recv(&myDevice, buf, 1);
+   		if (n != 0) {
+   			printf("%c\r\n", buf[0]);
+   			BT_send(&myDevice, buf, 1);
+   		}
+   	}
+
+
+	cleanup_platform();
+
+	return 0;
+}

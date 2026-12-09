@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="system_DVIClocking_0_0_synth_1" LaunchDir="U:/CPRE/488/final/demo/project_1/project_1.runs/system_DVIClocking_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="system_MIPI_CSI_2_RX_0_0_synth_1" LaunchDir="U:/CPRE/488/final/demo/project_1/project_1.runs/system_MIPI_CSI_2_RX_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="system_MIPI_D_PHY_RX_0_0_synth_1" LaunchDir="U:/CPRE/488/final/demo/project_1/project_1.runs/system_MIPI_D_PHY_RX_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="system_processing_system7_0_0_synth_1" LaunchDir="U:/CPRE/488/final/demo/project_1/project_1.runs/system_processing_system7_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="system_xbar_0_synth_1" LaunchDir="U:/CPRE/488/final/demo/project_1/project_1.runs/system_xbar_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="system_PmodBT2_0_0_synth_1" LaunchDir="U:/CPRE/488/final/demo/project_1/project_1.runs/system_PmodBT2_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="system_axi_gpio_0_0_synth_1" LaunchDir="U:/CPRE/488/final/demo/project_1/project_1.runs/system_axi_gpio_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="system_axi_gpio_0_1_synth_1" LaunchDir="U:/CPRE/488/final/demo/project_1/project_1.runs/system_axi_gpio_0_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="system_axi_gpio_0_0_synth_1"/>
+	</Run>
+	<Run Id="system_s00_mmu_0_synth_1" LaunchDir="U:/CPRE/488/final/demo/project_1/project_1.runs/system_s00_mmu_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+

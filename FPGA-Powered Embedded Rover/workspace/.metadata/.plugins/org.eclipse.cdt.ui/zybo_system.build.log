@@ -1,0 +1,10 @@
+21:11:24 **** Build of configuration Debug for project zybo_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 64117 C:/Users/agfisch/Final-Project/workspace/platform/export/platform/platform.xpfm standalone_domain C:/Users/agfisch/Final-Project/workspace/zybo_system/Debug/system.bif
+sdcard_gen --xpfm C:/Users/agfisch/Final-Project/workspace/platform/export/platform/platform.xpfm --sys_config platform --bif C:/Users/agfisch/Final-Project/workspace/zybo_system/Debug/system.bif --bitstream C:/Users/agfisch/Final-Project/workspace/zybo/_ide/bitstream/system_wrapper.bit --elf C:/Users/agfisch/Final-Project/workspace/zybo/Debug/zybo.elf,ps7_cortexa9_0
+creating BOOT.BIN using C:/Users/agfisch/Final-Project/workspace/zybo/_ide/bitstream/system_wrapper.bit
+Running C:/Xilinx/Vitis/2020.1/bin/bootgen  -image C:/Users/agfisch/Final-Project/workspace/zybo_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+
+21:11:27 Build Finished (took 2s.923ms)
+

@@ -1,0 +1,85 @@
+#include <stdio.h>
+#include "platform.h"
+#include "xil_printf.h"
+#include <stdint.h>
+#include "xparameters.h"
+#include "sleep.h"
+#include "xtime_l.h"
+#include "xgpio.h"
+
+//Trigger pulse    : 10us minimum
+//Echo timeout max : 38ms
+//Max range        : ~400cm
+//Min range        : ~2cm
+//Recovery Time    : 60ms between measurements
+
+#define PING_TRIG_BASEADDR XPAR_AXI_GPIO_2_BASEADDR
+#define PING_ECHO_BASEADDR XPAR_AXI_GPIO_3_BASEADDR
+#define PING_GPIO_CHANNEL     1
+#define PING_INVALID            0xFFFFFFFFu
+
+#define DATA      0x00
+#define TRI       0x04
+
+int ping_init(void){
+
+    // Configure TRIG pin as output
+    Xil_Out32(PING_TRIG_BASEADDR + TRI, 0x00000000);
+    // Configure ECHO pin as input
+    Xil_Out32(PING_ECHO_BASEADDR + TRI, 0xFFFFFFFF);
+    // Ensure TRIG starts low
+    Xil_Out32(PING_TRIG_BASEADDR + DATA, 0x0);
+
+    xil_printf("PING initialized\r\n");
+    return 0;
+}
+
+uint32_t ping_get_distance_cm(void){
+    XTime t_time, start_time, current_time, end_time;
+    uint32_t duration_us, ping_distance;
+
+    // 1. Send a 10us pulse on TRIG
+    Xil_Out32(PING_TRIG_BASEADDR + DATA, 0x1); // Set TRIG high
+    usleep(10);                                // Wait 10us
+    Xil_Out32(PING_TRIG_BASEADDR + DATA, 0x0); // Set TRIG low
+
+    // 2. Wait for ECHO to go high with timeout
+    XTime_GetTime(&t_time);
+    while ((Xil_In32(PING_ECHO_BASEADDR + DATA) & 0x1) == 0) {
+        XTime_GetTime(&current_time);
+        duration_us = (uint32_t)(((current_time - t_time) * 1000000ULL) / COUNTS_PER_SECOND);
+        if (duration_us >= 5000) {
+            xil_printf("PING: No ECHO received\r\n");
+            return 0;
+        }
+    }
+
+    // 3. Record start time immediately after it hits high
+    XTime_GetTime(&start_time);
+
+    // 4. Wait for ECHO to go low with 38ms spec limit
+    while ((Xil_In32(PING_ECHO_BASEADDR + DATA) & 0x1) == 1) {
+        XTime_GetTime(&current_time);
+        duration_us = (uint32_t)(((current_time - start_time) * 1000000ULL) / COUNTS_PER_SECOND);
+        if (duration_us >= 38000) {
+            xil_printf("PING: ECHO stuck high\r\n");
+            return 0;
+        }
+    }
+
+    // 5. Record end time immediately after it hits low
+    XTime_GetTime(&end_time);
+
+    // 6. Calculate distance
+    ping_distance = (uint32_t)(((end_time - start_time) * 1000000ULL) / COUNTS_PER_SECOND) / 58;
+
+    // 7. Stay within sensor range
+    if (ping_distance < 2 || ping_distance > 400) {
+        xil_printf("PING: Out of range (%u cm)\r\n", ping_distance);
+        return PING_INVALID;
+    }
+
+    xil_printf("PING Distance: %u cm\r\n", ping_distance);
+    usleep(60000);
+    return ping_distance;
+}

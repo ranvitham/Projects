@@ -1,0 +1,14 @@
+#ifndef CONTROL_H
+#define CONTROL_H
+
+#include "xil_types.h"
+
+int control_init(void);
+void control_stop_all(void);
+
+void control_drive_forward_pid(float distance_m);
+void control_print_encoders(void);
+void control_encoder_test_loop(void);
+void control_turn_pid(float target_angle_deg);
+
+#endif

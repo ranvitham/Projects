@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;final/src/BT2&apos; to &apos;BT2 (system library)&apos;" description="Rename resource &apos;BT2&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/BT2" name="BT2 (system library)" stamp="1778360174401" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;final/src/BT2 (system library)&apos; to &apos;BT2_PMOD&apos;" description="Rename resource &apos;BT2 (system library)&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/BT2 (system library)" name="BT2_PMOD" stamp="1778360281262" updateReferences="true"/>
+</session>

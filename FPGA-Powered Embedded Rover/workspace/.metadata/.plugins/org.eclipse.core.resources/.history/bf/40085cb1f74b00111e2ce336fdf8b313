@@ -1,0 +1,44 @@
+#include <stdio.h>
+#include "platform.h"
+#include "xil_cache.h"
+
+#include "BT.h"
+#include "camera.hpp"
+#include "control.h"
+
+
+
+
+int main()
+{
+	init_platform();
+
+	BT_init();
+	camera_init();
+	control_init();
+
+
+
+   	char buf[100];
+   	int n = 0;
+
+   	while (1) {
+//   		n = snprintf((char *) buf, sizeof((char *) buf), "Gyro data:\r\n\tX: %#X\r\nY: %#X\r\nZ: %#X\r\n\n\n", (unsigned int) get_gyro_X, (unsigned int) get_gyro_Y, (unsigned int) get_gyro_Z);
+   		n = snprintf(buf, sizeof(buf), "%#X\r\n", (unsigned int) get_gyro_X);
+   		BT_send((u8 *) buf, n);
+
+   		usleep(1000000);
+
+
+//   		n = BT_recv(buf, 1);
+//   		if (n != 0) {
+//   			printf("%c\r\n", buf[0]);
+//   			BT_send(buf, 1);
+//   		}
+   	}
+
+
+	cleanup_platform();
+
+	return 0;
+}

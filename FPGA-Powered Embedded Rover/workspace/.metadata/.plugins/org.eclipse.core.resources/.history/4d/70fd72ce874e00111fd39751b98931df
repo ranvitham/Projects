@@ -1,0 +1,18 @@
+#ifndef PING_H
+#define PING_H
+
+#define PING_TRIG_BASEADDR XPAR_AXI_GPIO_2_BASEADDR
+#define PING_ECHO_BASEADDR XPAR_AXI_GPIO_3_BASEADDR
+#define PING_GPIO_CHANNEL     1
+#define PING_INVALID 0xFFFFFFFFu
+
+#define DATA 0x00
+#define TRI 0x04
+
+#include "xgpio.h"
+
+int ping_init(void);
+int ping_get_distance_cm(void);
+int ping_obstacle_detected(int threshold_cm);
+
+#endif

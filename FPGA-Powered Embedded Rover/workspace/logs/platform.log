@@ -1,0 +1,63 @@
+TRACE::2026-05-12.20:20:31::SCWPlatform::Trying to open the hw design at C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:20:31::SCWPlatform::DSA given C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:20:31::SCWPlatform::DSA absoulate path C:/Users/agfisch/Final-Project/workspace/hw
+TRACE::2026-05-12.20:20:33::SCWPlatform::DSA directory C:/Users/agfisch/Final-Project/workspace
+TRACE::2026-05-12.20:20:33::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/hw/system_wrapper.xsa
+TRACE::2026-05-12.20:20:33::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+TRACE::2026-05-12.20:20:33::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/tempdsa/system_wrapper.xsa
+TRACE::2026-05-12.20:20:33::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+ERROR::2026-05-12.20:20:33::SCWPlatform::Error: Hw specification provided does not have the HwDb, please check: 
+TRACE::2026-05-12.20:20:33::SCWPlatform::Trying to open the hw design at C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:20:33::SCWPlatform::DSA given C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:20:33::SCWPlatform::DSA absoulate path C:/Users/agfisch/Final-Project/workspace/hw
+TRACE::2026-05-12.20:20:33::SCWPlatform::DSA directory C:/Users/agfisch/Final-Project/workspace
+TRACE::2026-05-12.20:20:33::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/hw/system_wrapper.xsa
+TRACE::2026-05-12.20:20:33::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+TRACE::2026-05-12.20:20:33::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/tempdsa/system_wrapper.xsa
+TRACE::2026-05-12.20:20:33::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+ERROR::2026-05-12.20:20:33::SCWPlatform::Error: Hw specification provided does not have the HwDb, please check: 
+TRACE::2026-05-12.20:20:43::SCWPlatform::Trying to open the hw design at C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:20:43::SCWPlatform::DSA given C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:20:43::SCWPlatform::DSA absoulate path C:/Users/agfisch/Final-Project/workspace/hw
+TRACE::2026-05-12.20:20:43::SCWPlatform::DSA directory C:/Users/agfisch/Final-Project/workspace
+TRACE::2026-05-12.20:20:43::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/hw/system_wrapper.xsa
+TRACE::2026-05-12.20:20:43::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+TRACE::2026-05-12.20:20:43::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/tempdsa/system_wrapper.xsa
+TRACE::2026-05-12.20:20:43::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+ERROR::2026-05-12.20:20:43::SCWPlatform::Error: Hw specification provided does not have the HwDb, please check: 
+TRACE::2026-05-12.20:20:50::SCWPlatform::Trying to open the hw design at C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:20:50::SCWPlatform::DSA given C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:20:50::SCWPlatform::DSA absoulate path C:/Users/agfisch/Final-Project/workspace/hw
+TRACE::2026-05-12.20:20:50::SCWPlatform::DSA directory C:/Users/agfisch/Final-Project/workspace
+TRACE::2026-05-12.20:20:50::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/hw/system_wrapper.xsa
+TRACE::2026-05-12.20:20:50::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+TRACE::2026-05-12.20:20:50::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/tempdsa/system_wrapper.xsa
+TRACE::2026-05-12.20:20:50::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+ERROR::2026-05-12.20:20:50::SCWPlatform::Error: Hw specification provided does not have the HwDb, please check: 
+TRACE::2026-05-12.20:21:26::SCWPlatform::Trying to open the hw design at C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:21:26::SCWPlatform::DSA given C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:21:26::SCWPlatform::DSA absoulate path C:/Users/agfisch/Final-Project/workspace/hw
+TRACE::2026-05-12.20:21:26::SCWPlatform::DSA directory C:/Users/agfisch/Final-Project/workspace
+TRACE::2026-05-12.20:21:26::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/hw/system_wrapper.xsa
+TRACE::2026-05-12.20:21:26::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+TRACE::2026-05-12.20:21:26::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/tempdsa/system_wrapper.xsa
+TRACE::2026-05-12.20:21:26::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+ERROR::2026-05-12.20:21:26::SCWPlatform::Error: Hw specification provided does not have the HwDb, please check: 
+TRACE::2026-05-12.20:21:26::SCWPlatform::Trying to open the hw design at C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:21:26::SCWPlatform::DSA given C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:21:26::SCWPlatform::DSA absoulate path C:/Users/agfisch/Final-Project/workspace/hw
+TRACE::2026-05-12.20:21:26::SCWPlatform::DSA directory C:/Users/agfisch/Final-Project/workspace
+TRACE::2026-05-12.20:21:26::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/hw/system_wrapper.xsa
+TRACE::2026-05-12.20:21:26::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+TRACE::2026-05-12.20:21:26::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/tempdsa/system_wrapper.xsa
+TRACE::2026-05-12.20:21:26::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+ERROR::2026-05-12.20:21:26::SCWPlatform::Error: Hw specification provided does not have the HwDb, please check: 
+TRACE::2026-05-12.20:21:37::SCWPlatform::Trying to open the hw design at C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:21:37::SCWPlatform::DSA given C:/Users/agfisch/Final-Project/workspace//hw/
+TRACE::2026-05-12.20:21:37::SCWPlatform::DSA absoulate path C:/Users/agfisch/Final-Project/workspace/hw
+TRACE::2026-05-12.20:21:37::SCWPlatform::DSA directory C:/Users/agfisch/Final-Project/workspace
+TRACE::2026-05-12.20:21:37::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/hw/system_wrapper.xsa
+TRACE::2026-05-12.20:21:37::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+TRACE::2026-05-12.20:21:37::SCWPlatform:: Platform Path C:/Users/agfisch/Final-Project/workspace/system_wrapper/tempdsa/system_wrapper.xsa
+TRACE::2026-05-12.20:21:37::SCWPlatform:: Unique name xilinx:zybo-z7-20::0.0
+ERROR::2026-05-12.20:21:37::SCWPlatform::Error: Hw specification provided does not have the HwDb, please check: 

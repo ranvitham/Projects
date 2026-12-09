@@ -1,0 +1,39 @@
+#include <stdio.h>
+#include "platform.h"
+#include "xil_cache.h"
+
+#include "BT.h"
+#include "camera.hpp"
+#include "control.h"
+
+
+
+
+int main()
+{
+	init_platform();
+
+	BT_init();
+	camera_init();
+	control_init();
+
+//	sleep(2);
+//	control_turn_pid(90.0f);
+//	sleep(2);
+//	control_drive_forward_pid(1.0f);
+//	sleep(2);
+//	control_turn_pid(-90.0f);
+//	sleep(2);
+
+	//control_encoder_test_loop();
+
+	while(1) {
+		control_stop_all();
+		sleep(1);
+	}
+
+
+	cleanup_platform();
+
+	return 0;
+}

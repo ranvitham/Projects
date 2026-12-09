@@ -1,0 +1,129 @@
+21:11:20 **** Build of configuration Debug for project zybo ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/ov5640/OV5640.cpp'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/ov5640/OV5640.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/ov5640/OV5640.d" -MT"src/ov5640/OV5640.o" -o "src/ov5640/OV5640.o" "../src/ov5640/OV5640.cpp"
+'Finished building: ../src/ov5640/OV5640.cpp'
+' '
+'Building file: ../src/BT2_PMOD/PmodBT2.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/BT2_PMOD/PmodBT2.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/BT2_PMOD/PmodBT2.d" -MT"src/BT2_PMOD/PmodBT2.o" -o "src/BT2_PMOD/PmodBT2.o" "../src/BT2_PMOD/PmodBT2.c"
+'Finished building: ../src/BT2_PMOD/PmodBT2.c'
+' '
+'Building file: ../src/BT2_PMOD/xuartns550.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/BT2_PMOD/xuartns550.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/BT2_PMOD/xuartns550.d" -MT"src/BT2_PMOD/xuartns550.o" -o "src/BT2_PMOD/xuartns550.o" "../src/BT2_PMOD/xuartns550.c"
+'Finished building: ../src/BT2_PMOD/xuartns550.c'
+' '
+'Building file: ../src/BT2_PMOD/xuartns550_format.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/BT2_PMOD/xuartns550_format.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/BT2_PMOD/xuartns550_format.d" -MT"src/BT2_PMOD/xuartns550_format.o" -o "src/BT2_PMOD/xuartns550_format.o" "../src/BT2_PMOD/xuartns550_format.c"
+'Finished building: ../src/BT2_PMOD/xuartns550_format.c'
+' '
+'Building file: ../src/BT2_PMOD/xuartns550_intr.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/BT2_PMOD/xuartns550_intr.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/BT2_PMOD/xuartns550_intr.d" -MT"src/BT2_PMOD/xuartns550_intr.o" -o "src/BT2_PMOD/xuartns550_intr.o" "../src/BT2_PMOD/xuartns550_intr.c"
+'Finished building: ../src/BT2_PMOD/xuartns550_intr.c'
+' '
+'Building file: ../src/BT2_PMOD/xuartns550_l.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/BT2_PMOD/xuartns550_l.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/BT2_PMOD/xuartns550_l.d" -MT"src/BT2_PMOD/xuartns550_l.o" -o "src/BT2_PMOD/xuartns550_l.o" "../src/BT2_PMOD/xuartns550_l.c"
+'Finished building: ../src/BT2_PMOD/xuartns550_l.c'
+' '
+'Building file: ../src/BT2_PMOD/xuartns550_options.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/BT2_PMOD/xuartns550_options.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/BT2_PMOD/xuartns550_options.d" -MT"src/BT2_PMOD/xuartns550_options.o" -o "src/BT2_PMOD/xuartns550_options.o" "../src/BT2_PMOD/xuartns550_options.c"
+'Finished building: ../src/BT2_PMOD/xuartns550_options.c'
+' '
+'Building file: ../src/BT2_PMOD/xuartns550_selftest.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/BT2_PMOD/xuartns550_selftest.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/BT2_PMOD/xuartns550_selftest.d" -MT"src/BT2_PMOD/xuartns550_selftest.o" -o "src/BT2_PMOD/xuartns550_selftest.o" "../src/BT2_PMOD/xuartns550_selftest.c"
+'Finished building: ../src/BT2_PMOD/xuartns550_selftest.c'
+' '
+'Building file: ../src/BT2_PMOD/xuartns550_stats.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/BT2_PMOD/xuartns550_stats.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/BT2_PMOD/xuartns550_stats.d" -MT"src/BT2_PMOD/xuartns550_stats.o" -o "src/BT2_PMOD/xuartns550_stats.o" "../src/BT2_PMOD/xuartns550_stats.c"
+'Finished building: ../src/BT2_PMOD/xuartns550_stats.c'
+' '
+'Building file: ../src/BT.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/BT.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/BT.d" -MT"src/BT.o" -o "src/BT.o" "../src/BT.c"
+'Finished building: ../src/BT.c'
+' '
+'Building file: ../src/PmodACL2.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/PmodACL2.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/PmodACL2.d" -MT"src/PmodACL2.o" -o "src/PmodACL2.o" "../src/PmodACL2.c"
+'Finished building: ../src/PmodACL2.c'
+' '
+'Building file: ../src/PmodGYRO.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/PmodGYRO.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/PmodGYRO.d" -MT"src/PmodGYRO.o" -o "src/PmodGYRO.o" "../src/PmodGYRO.c"
+'Finished building: ../src/PmodGYRO.c'
+' '
+'Building file: ../src/camera.cpp'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/camera.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/camera.d" -MT"src/camera.o" -o "src/camera.o" "../src/camera.cpp"
+'Finished building: ../src/camera.cpp'
+' '
+'Building file: ../src/control.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/control.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/control.d" -MT"src/control.o" -o "src/control.o" "../src/control.c"
+'Finished building: ../src/control.c'
+' '
+'Building file: ../src/main.cc'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.cc"
+'Finished building: ../src/main.cc'
+' '
+'Building file: ../src/ping.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/ping.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/ping.d" -MT"src/ping.o" -o "src/ping.o" "../src/ping.c"
+In file included from ../src/ping.c:7:
+C:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include/xtime_l.h:65:70: note: #pragma message: For the sleep routines, Global timer is being used
+   65 | #pragma message ("For the sleep routines, Global timer is being used")
+      |                                                                      ^
+'Finished building: ../src/ping.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building file: ../src/xspi.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/xspi.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/xspi.d" -MT"src/xspi.o" -o "src/xspi.o" "../src/xspi.c"
+'Finished building: ../src/xspi.c'
+' '
+'Building file: ../src/xspi_options.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/xspi_options.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/xspi_options.d" -MT"src/xspi_options.o" -o "src/xspi_options.o" "../src/xspi_options.c"
+'Finished building: ../src/xspi_options.c'
+' '
+'Building file: ../src/xspi_selftest.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/xspi_selftest.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/xspi_selftest.d" -MT"src/xspi_selftest.o" -o "src/xspi_selftest.o" "../src/xspi_selftest.c"
+'Finished building: ../src/xspi_selftest.c'
+' '
+'Building file: ../src/xspi_stats.c'
+'Invoking: ARM v7 g++ compiler'
+arm-none-eabi-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/xspi_stats.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/xspi_stats.d" -MT"src/xspi_stats.o" -o "src/xspi_stats.o" "../src/xspi_stats.c"
+'Finished building: ../src/xspi_stats.c'
+' '
+'Building target: zybo.elf'
+'Invoking: ARM v7 g++ linker'
+arm-none-eabi-g++ -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/agfisch/Final-Project/workspace/platform/export/platform/sw/platform/standalone_domain/bsplib/lib -o "zybo.elf"  ./src/ov5640/OV5640.o  ./src/BT2_PMOD/PmodBT2.o ./src/BT2_PMOD/xuartns550.o ./src/BT2_PMOD/xuartns550_format.o ./src/BT2_PMOD/xuartns550_intr.o ./src/BT2_PMOD/xuartns550_l.o ./src/BT2_PMOD/xuartns550_options.o ./src/BT2_PMOD/xuartns550_selftest.o ./src/BT2_PMOD/xuartns550_stats.o  ./src/BT.o ./src/PmodACL2.o ./src/PmodGYRO.o ./src/camera.o ./src/control.o ./src/main.o ./src/ping.o ./src/platform.o ./src/xspi.o ./src/xspi_options.o ./src/xspi_selftest.o ./src/xspi_stats.o   -Wl,--start-group,-lxil,-lgcc,-lc,-lstdc++,--end-group
+'Finished building target: zybo.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size zybo.elf  |tee "zybo.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+ 479804	   4184	  29580	 513568	  7d620	zybo.elf
+'Finished building: zybo.elf.size'
+' '
+
+21:11:24 Build Finished (took 4s.574ms)
+

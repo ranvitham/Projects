@@ -1,0 +1,16 @@
+#ifndef CONTROL_H
+#define CONTROL_H
+
+#include "xil_types.h"
+#include <stdint.h>
+
+int control_init(void);
+void control_stop_all(void);
+
+void control_drive_forward_pid(float distance_m);
+
+uint16_t get_gyro_X();
+uint16_t get_gyro_Y();
+uint16_t get_gyro_Z();
+
+#endif

@@ -1,0 +1,13 @@
+#include "BT.h"
+
+
+
+
+
+void BT_init() {
+	BT2_Begin(&myDevice,
+			  XPAR_PMODBT2_0_AXI_LITE_GPIO_BASEADDR,
+			  XPAR_PMODBT2_0_AXI_LITE_UART_BASEADDR,
+			  BT2_UART_AXI_CLOCK_FREQ,
+			  115200);
+}
