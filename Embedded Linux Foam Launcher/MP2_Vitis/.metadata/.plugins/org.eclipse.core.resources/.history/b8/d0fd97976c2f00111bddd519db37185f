@@ -1,0 +1,1 @@
+void process_frame_for_tracking(uint16_t* camera_frame, uint16_t* hdmi_frame)

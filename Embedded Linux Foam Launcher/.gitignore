@@ -1,0 +1,13 @@
+SB4A/buildstats/
+SB4A/cache/
+SB4A/deploy/
+SB4A/hosttools/
+SB4A/log/
+SB4A/pkgdata/
+SB4A/sstate-control/
+SB4A/stamps/
+SB4A/sysroots-components/
+SB4A/sysroots-uninative/
+SB4A/work-shared/
+SB4A/work/
+SB4A/saved_tmpdir/

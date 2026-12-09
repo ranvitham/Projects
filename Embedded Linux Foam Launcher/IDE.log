@@ -1,0 +1,8 @@
+09:43:57 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\ojewell\MP3\temp_xsdb_launch_script.tcl
+09:43:57 INFO  : Registering command handlers for Vitis TCF services
+09:43:59 INFO  : XSCT server has started successfully.
+09:43:59 INFO  : Platform repository initialization has completed.
+09:44:01 INFO  : Successfully done setting XSCT server connection channel  
+09:44:01 INFO  : plnx-install-location is set to ''
+09:44:01 INFO  : Successfully done query RDI_DATADIR 
+09:44:01 INFO  : Successfully done setting workspace for the tool. 
