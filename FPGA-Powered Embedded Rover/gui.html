@@ -1,0 +1,465 @@
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:var(--color-background-primary);
+    --bg2:var(--color-background-secondary);
+    --bg3:var(--color-background-tertiary);
+    --border:var(--color-border-tertiary);
+    --border2:var(--color-border-secondary);
+    --text:var(--color-text-primary);
+    --muted:var(--color-text-secondary);
+    --hint:var(--color-text-tertiary);
+    --accent:#1D9E75;
+    --accent2:#0F6E56;
+    --warn:#BA7517;
+    --danger:#E24B4A;
+    --info:#378ADD;
+    --mono:'Space Mono',monospace;
+    --sans:'DM Sans',sans-serif;
+    --rad:10px;
+  }
+  body{font-family:var(--sans);color:var(--text);background:transparent;padding:0 0 2rem}
+
+  /* header */
+  .hdr{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem .75rem;border-bottom:0.5px solid var(--border)}
+  .hdr-left{display:flex;align-items:center;gap:10px}
+  .logo-dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+  .title{font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--text)}
+  .ws-row{display:flex;align-items:center;gap:8px}
+  .ws-label{font-size:12px;color:var(--muted)}
+  .ws-pill{font-family:var(--mono);font-size:11px;padding:3px 10px;border-radius:20px;font-weight:700}
+  .ws-pill.connected{background:rgba(29,158,117,.15);color:var(--accent)}
+  .ws-pill.disconnected{background:rgba(226,75,74,.1);color:var(--danger)}
+  .ws-pill.sim{background:rgba(55,138,221,.12);color:var(--info)}
+  .ws-btn{font-size:11px;font-family:var(--mono);padding:3px 10px;border-radius:20px;border:0.5px solid var(--border2);background:transparent;color:var(--muted);cursor:pointer}
+  .ws-btn:hover{background:var(--bg2)}
+
+  /* grid */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+  .card{background:var(--bg);border:0.5px solid var(--border);border-radius:var(--rad);padding:1rem 1.25rem}
+  .card-wide{grid-column:1/-1}
+  .card-label{font-size:11px;font-family:var(--mono);letter-spacing:.08em;color:var(--hint);margin-bottom:.75rem;text-transform:uppercase}
+
+  /* status bar */
+  .status-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0 12px 0}
+  .stat{background:var(--bg2);border-radius:8px;padding:.7rem 1rem}
+  .stat-label{font-size:11px;color:var(--hint);margin-bottom:4px}
+  .stat-val{font-family:var(--mono);font-size:18px;font-weight:700;color:var(--text)}
+  .stat-val.accent{color:var(--accent)}
+  .stat-unit{font-size:11px;color:var(--muted);margin-left:3px;font-weight:400}
+
+  /* ping vis */
+  .ping-wrap{position:relative;height:80px;margin:.5rem 0}
+  .ping-arc-svg{width:100%;height:80px}
+  .ping-distance-label{font-family:var(--mono);font-size:22px;font-weight:700;color:var(--text)}
+  .ping-unit{font-size:13px;color:var(--muted);margin-left:4px}
+  .ping-range-label{font-size:11px;color:var(--hint);margin-top:2px}
+  .ping-bar-track{width:100%;height:8px;background:var(--bg2);border-radius:4px;margin:.5rem 0;overflow:hidden}
+  .ping-bar-fill{height:8px;border-radius:4px;background:var(--accent);transition:width .3s ease}
+  .ping-bar-fill.warn{background:var(--warn)}
+  .ping-bar-fill.danger{background:var(--danger)}
+
+  /* heading compass */
+  .compass-wrap{display:flex;align-items:center;justify-content:center;margin:.5rem 0}
+  .compass-ring{position:relative;width:90px;height:90px}
+  .compass-ring svg{width:90px;height:90px}
+
+  /* command inputs */
+  .cmd-row{display:flex;gap:8px;align-items:flex-end}
+  .input-group{flex:1}
+  .input-group label{display:block;font-size:11px;color:var(--hint);margin-bottom:4px;font-family:var(--mono)}
+  .input-group input{width:100%;height:34px;background:var(--bg2);border:0.5px solid var(--border2);border-radius:6px;padding:0 10px;font-size:14px;font-family:var(--mono);color:var(--text)}
+  .input-group input:focus{outline:none;border-color:var(--accent)}
+  .cmd-btn{height:34px;padding:0 16px;background:transparent;border:0.5px solid var(--border2);border-radius:6px;font-size:13px;font-family:var(--mono);color:var(--text);cursor:pointer;white-space:nowrap;transition:background .15s}
+  .cmd-btn:hover{background:var(--bg2)}
+  .cmd-btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .cmd-btn.primary:hover{background:var(--accent2)}
+  .cmd-btn.danger{border-color:rgba(226,75,74,.5);color:var(--danger)}
+  .cmd-btn.danger:hover{background:rgba(226,75,74,.08)}
+
+  /* turn selector */
+  .turn-seg{display:flex;gap:6px;margin-bottom:.5rem}
+  .seg-btn{flex:1;height:30px;border:0.5px solid var(--border2);border-radius:6px;background:transparent;font-size:12px;font-family:var(--mono);color:var(--muted);cursor:pointer}
+  .seg-btn.active{background:var(--info);color:#fff;border-color:var(--info)}
+
+  /* log */
+  .log-box{font-family:var(--mono);font-size:11px;background:var(--bg2);border-radius:6px;padding:.5rem .75rem;height:100px;overflow-y:auto;color:var(--muted);border:0.5px solid var(--border)}
+  .log-line{padding:1px 0;line-height:1.6}
+  .log-line.tx{color:var(--info)}
+  .log-line.rx{color:var(--accent)}
+  .log-line.err{color:var(--danger)}
+  .log-line.sys{color:var(--hint)}
+  .log-time{color:var(--hint);margin-right:6px}
+
+  /* stop */
+  .estop{width:100%;height:40px;background:rgba(226,75,74,.1);border:1.5px solid rgba(226,75,74,.4);border-radius:8px;font-size:13px;font-family:var(--mono);font-weight:700;color:var(--danger);cursor:pointer;letter-spacing:.06em;transition:background .15s}
+  .estop:hover{background:rgba(226,75,74,.2)}
+
+  /* ws input */
+  .ws-url-row{display:flex;gap:6px;align-items:center;margin-top:.5rem}
+  .ws-url-input{flex:1;height:30px;background:var(--bg2);border:0.5px solid var(--border2);border-radius:6px;padding:0 8px;font-size:12px;font-family:var(--mono);color:var(--text)}
+  .ws-url-input:focus{outline:none;border-color:var(--accent)}
+
+  /* sim toggle */
+  .sim-notice{font-size:11px;color:var(--info);font-family:var(--mono);margin-top:.4rem;opacity:.8}
+
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+  .pulsing{animation:pulse 1.2s ease-in-out infinite}
+</style>
+
+<!-- HEADER -->
+<div class="hdr">
+  <div class="hdr-left">
+    <div class="logo-dot" id="live-dot"></div>
+    <span class="title">ZYBO // MISSION CONTROL</span>
+  </div>
+  <div class="ws-row">
+    <span class="ws-label">WebSocket</span>
+    <span class="ws-pill sim" id="ws-status-pill">SIM</span>
+    <button class="cmd-btn" id="ws-toggle-btn" onclick="toggleWsPanel()">SETTINGS</button>
+  </div>
+</div>
+
+<!-- WS CONFIG PANEL (hidden by default) -->
+<div id="ws-panel" style="display:none;padding:8px 12px;border-bottom:0.5px solid var(--border);background:var(--bg2)">
+  <div style="font-size:11px;color:var(--hint);margin-bottom:4px;font-family:var(--mono)">WebSocket URL</div>
+  <div class="ws-url-row">
+    <input class="ws-url-input" id="ws-url" placeholder="ws://192.168.1.x:8765" value="ws://192.168.1.100:8765"/>
+    <button class="cmd-btn primary" onclick="connectWs()" style="height:30px;font-size:11px">CONNECT</button>
+    <button class="cmd-btn" onclick="disconnectWs()" style="height:30px;font-size:11px">DISCONNECT</button>
+  </div>
+</div>
+
+<!-- STATUS STATS -->
+<div style="padding:12px 12px 0">
+  <div class="status-bar">
+    <div class="stat">
+      <div class="stat-label">Heading</div>
+      <div class="stat-val accent" id="stat-heading">0<span class="stat-unit">°</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Distance traveled</div>
+      <div class="stat-val" id="stat-dist">0<span class="stat-unit">cm</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">PING distance</div>
+      <div class="stat-val" id="stat-ping">---<span class="stat-unit">cm</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Last command</div>
+      <div class="stat-val" id="stat-cmd" style="font-size:13px">---</div>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN GRID -->
+<div class="grid">
+  <!-- CONTROLLER -->
+  <div class="card">
+    <div class="card-label">Controller</div>
+    <div class="cmd-row">
+        <div class="input-group">
+            <label>Distance</label>
+            <input type="number" id="controller-press" value="100" min="1" max="500" step="1"/>
+        </div>
+        <button class="cmd-btn primary" onclick="sendController()">SEND</button>
+    </div>
+  </div>
+  <!-- DRIVE COMMAND -->
+  <div class="card">
+    <div class="card-label">Drive command</div>
+    <div class="cmd-row">
+      <div class="input-group">
+        <label>Distance (cm)</label>
+        <input type="number" id="drive-dist" value="100" min="1" max="500" step="1"/>
+      </div>
+      <button class="cmd-btn primary" onclick="sendDrive()">SEND ↗</button>
+    </div>
+  </div>
+
+  <!-- TURN COMMAND -->
+  <div class="card">
+    <div class="card-label">Turn command</div>
+    <div class="turn-seg">
+      <button class="seg-btn active" id="turn-left" onclick="setTurnDir('left')">◀ LEFT</button>
+      <button class="seg-btn" id="turn-right" onclick="setTurnDir('right')">RIGHT ▶</button>
+    </div>
+    <div class="cmd-row">
+      <div class="input-group">
+        <label>Degrees (°)</label>
+        <input type="number" id="turn-deg" value="90" min="1" max="360" step="1"/>
+      </div>
+      <button class="cmd-btn primary" onclick="sendTurn()">SEND ↗</button>
+    </div>
+  </div>
+
+  <!-- PING SENSOR -->
+  <div class="card">
+    <div class="card-label">PING Sensor</div>
+    <div style="display:flex;align-items:center;gap:1.5rem">
+      <div>
+        <div style="display:flex;align-items:baseline">
+          <span class="ping-distance-label" id="ping-big">---</span>
+          <span class="ping-unit">cm</span>
+        </div>
+        <div class="ping-range-label" id="ping-range-label">Range: 2 – 300 cm</div>
+        <div style="font-size:11px;color:var(--hint);margin-top:2px" id="ping-inches">--- in</div>
+      </div>
+      <div style="flex:1">
+        <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--hint);font-family:var(--mono);margin-bottom:3px">
+          <span>2 cm</span><span>150 cm</span><span>300 cm</span>
+        </div>
+        <div class="ping-bar-track"><div class="ping-bar-fill" id="ping-bar" style="width:0%"></div></div>
+        <div style="font-size:10px;color:var(--hint);margin-top:3px" id="ping-status-text">Waiting for data...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADING + DISTANCE -->
+  <div class="card">
+    <div class="card-label">Navigation</div>
+    <div style="display:flex;align-items:center;gap:1.5rem">
+      <div class="compass-wrap">
+        <svg viewBox="0 0 90 90" width="90" height="90">
+          <circle cx="45" cy="45" r="42" fill="none" stroke="#cccccc" stroke-width="0.5"/>
+          <circle cx="45" cy="45" r="36" fill="#cccccc"/>
+          <text x="45" y="13" text-anchor="middle" font-size="11" font-family="Space Mono,monospace" fill="var(--color-text-tertiary)">N</text>
+          <text x="45" y="84" text-anchor="middle" font-size="11" font-family="Space Mono,monospace" fill="var(--color-text-tertiary)">S</text>
+          <text x="6"  y="49" text-anchor="middle" font-size="11" font-family="Space Mono,monospace" fill="var(--color-text-tertiary)">W</text>
+          <text x="84" y="49" text-anchor="middle" font-size="11" font-family="Space Mono,monospace" fill="var(--color-text-tertiary)">E</text>
+          <!-- Tick marks -->
+          <g id="ticks"></g>
+          <!-- Needle -->
+          <g id="needle-group" transform="rotate(0 45 45)">
+            <polygon points="45,12 42,45 45,50 48,45" fill="#1D9E75" opacity="0.9"/>
+            <polygon points="45,78 42,45 45,50 48,45" fill="var(--color-text-tertiary)" opacity="0.5"/>
+          </g>
+          <circle cx="45" cy="45" r="4" fill="var(--color-background-primary)" stroke="var(--color-border-secondary)" stroke-width="0.5"/>
+        </svg>
+      </div>
+      <div>
+        <div style="margin-bottom:.75rem">
+          <div style="font-size:11px;color:var(--hint);font-family:var(--mono);margin-bottom:3px">Heading</div>
+          <div style="font-family:var(--mono);font-size:24px;font-weight:700;color:var(--accent)" id="nav-heading">0°</div>
+          <div style="font-size:11px;color:var(--hint)" id="nav-cardinal">North</div>
+        </div>
+        <div>
+          <div style="font-size:11px;color:var(--hint);font-family:var(--mono);margin-bottom:3px">Total traveled</div>
+          <div style="font-family:var(--mono);font-size:18px;font-weight:700" id="nav-dist">0 cm</div>
+          <div style="font-size:11px;color:var(--hint)" id="nav-dist-m">0.00 m</div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:.75rem;display:flex;gap:6px">
+      <button class="cmd-btn" style="flex:1;font-size:11px" onclick="sendMsg({type:'query',data:'nav'})">Refresh</button>
+      <button class="cmd-btn" style="flex:1;font-size:11px" onclick="resetNav()">Reset odometry</button>
+    </div>
+  </div>
+
+  <!-- MESSAGE LOG -->
+  <div class="card card-label">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
+      <div class="card-label" style="margin:0">Message log</div>
+      <button class="cmd-btn" style="font-size:11px;height:24px" onclick="clearLog()">Clear</button>
+    </div>
+    <div class="log-box" id="log-box"></div>
+  </div>
+
+  <!-- ESTOP -->
+  <div class="card card-wide" style="padding:.75rem 1.25rem">
+    <button class="estop" onclick="sendEstop()">⬛ EMERGENCY STOP</button>
+  </div>
+
+</div>
+
+<script>
+// ---- State ----
+var ws = null;
+var simMode = true;
+var turnDir = 'left';
+var heading = 0;
+var totalDist = 0;
+var simInterval = null;
+var pingSimInterval = null;
+var pingSimVal = 120;
+var pingSimDir = -1;
+
+// Draw compass ticks
+(function(){
+  var g = document.getElementById('ticks');
+  for(var i=0;i<36;i++){
+    var ang = i*10, major = i%9===0;
+    var r1 = major?28:30, r2=33;
+    var rad = ang*Math.PI/180;
+    var x1=45+r1*Math.sin(rad), y1=45-r1*Math.cos(rad);
+    var x2=45+r2*Math.sin(rad), y2=45-r2*Math.cos(rad);
+    var l=document.createElementNS('http://www.w3.org/2000/svg','line');
+    l.setAttribute('x1',x1);l.setAttribute('y1',y1);l.setAttribute('x2',x2);l.setAttribute('y2',y2);
+    l.setAttribute('stroke','var(--color-border-secondary)');l.setAttribute('stroke-width',major?'1':'0.5');
+    g.appendChild(l);
+  }
+})();
+
+// ---- Logging ----
+function log(msg, cls){
+  var now = new Date();
+  var ts = now.toTimeString().slice(0,8);
+  var box = document.getElementById('log-box');
+  var d = document.createElement('div');
+  d.className = 'log-line '+(cls||'sys');
+  d.innerHTML = '<span class="log-time">'+ts+'</span>'+msg;
+  box.appendChild(d);
+  box.scrollTop = box.scrollHeight;
+}
+function clearLog(){document.getElementById('log-box').innerHTML='';}
+
+// ---- WebSocket ----
+function toggleWsPanel(){
+  var p=document.getElementById('ws-panel');
+  p.style.display=p.style.display==='none'?'block':'none';
+}
+function connectWs(){
+  var url=document.getElementById('ws-url').value.trim();
+  if(!url){return;}
+  if(ws){ws.close();}
+  try{
+    ws=new WebSocket(url);
+    ws.onopen=function(){
+      simMode=false;
+      setWsStatus('connected');
+      log('Connected to '+url,'rx');
+    };
+    ws.onclose=function(){
+      log('Disconnected!','sys');
+    };
+    ws.onerror=function(){
+      log('Connection failed — check URL and that Zybo server is running','err');
+    };
+    ws.onmessage=function(e){
+      try{var d=JSON.parse(e.data); handleIncoming(d);}
+      catch(ex){log('Bad JSON: '+e.data,'err');}
+    };
+    log('Connecting to '+url+'...','sys');
+  }catch(ex){log('Invalid URL','err');}
+}
+function disconnectWs(){
+  if(ws){ws.close();ws=null;}
+  simMode=true; setWsStatus('sim');
+}
+function setWsStatus(s){
+  var pill=document.getElementById('ws-status-pill');
+  var dot=document.getElementById('live-dot');
+  pill.className='ws-pill '+s;
+  if(s==='connected'){pill.textContent='LIVE';dot.style.background='var(--accent)';}
+  else if(s==='disconnected'){pill.textContent='OFF';dot.style.background='var(--danger)';}
+  else{pill.textContent='SIM';dot.style.background='var(--info)';}
+}
+
+// ---- Send message ----
+function sendMsg(obj){
+  var str=JSON.stringify(obj);
+  if(!simMode && ws && ws.readyState===1){
+    ws.send(str);
+    log('TX → '+str,'tx');
+  } else {
+    log('SIM TX → '+str,'tx');
+    // Simulate echo / response
+    setTimeout(function(){simResponse(obj);},200+Math.random()*300);
+  }
+  document.getElementById('stat-cmd').textContent=obj.type;
+}
+
+function handleIncoming(d){
+  log('RX ← '+JSON.stringify(d),'rx');
+  if(d.type==='nav'||d.type==='ack'){
+    if(d.heading!==undefined) heading=d.heading;
+    if(d.distance!==undefined) totalDist=d.distance;
+    updateNav(heading,totalDist);
+  }
+  if (d.type === 'ping') {
+    var cm = d.distance_cm ?? d.distance ?? d.data?.distance_cm ?? d.data?.distance;
+    if (cm !== undefined && !isNaN(cm)) {
+      updatePing(Number(cm));
+    } else {
+      log('Bad ping packet: ' + JSON.stringify(d), 'err');
+    }
+  }
+}
+
+// ---- Commands ----
+function setTurnDir(dir){
+  turnDir=dir;
+  document.getElementById('turn-left').className='seg-btn'+(dir==='left'?' active':'');
+  document.getElementById('turn-right').className='seg-btn'+(dir==='right'?' active':'');
+}
+function sendDrive(){
+  var d=parseFloat(document.getElementById('drive-dist').value)||100;
+  sendMsg({type:'drive',data:{distance:Math.round(d)}});
+}
+function sendController(){
+  sendMsg({type:'controller'});
+}
+function quickDrive(d){document.getElementById('drive-dist').value=d;sendDrive();}
+function sendTurn(){
+  var deg=parseFloat(document.getElementById('turn-deg').value)||90;
+  sendMsg({type:'turn',data:{direction:turnDir,degrees:Math.round(deg)}});
+}
+function quickTurn(deg){document.getElementById('turn-deg').value=deg;sendTurn();}
+function sendEstop(){
+  sendMsg({type:'estop',data:{}});
+  log('⬛ EMERGENCY STOP SENT','err');
+}
+function resetNav(){
+  totalDist=0; heading=0; updateNav(0,0);
+  sendMsg({type:'reset',data:{}});
+}
+
+// ---- Nav display ----
+var cardinalNames=['North','NNE','NE','ENE','East','ESE','SE','SSE','South','SSW','SW','WSW','West','WNW','NW','NNW'];
+function updateNav(h,d){
+  document.getElementById('nav-heading').textContent=Math.round(h)+'°';
+  var ci=Math.round(h/22.5)%16;
+  document.getElementById('nav-cardinal').textContent=cardinalNames[ci];
+  document.getElementById('nav-dist').textContent=Math.round(d)+' cm';
+  document.getElementById('nav-dist-m').textContent=(d/100).toFixed(2)+' m';
+  document.getElementById('stat-heading').innerHTML=Math.round(h)+'<span class="stat-unit">°</span>';
+  document.getElementById('stat-dist').innerHTML=Math.round(d)+'<span class="stat-unit">cm</span>';
+  document.getElementById('needle-group').setAttribute('transform','rotate('+h+' 45 45)');
+}
+
+// ---- PING display ----
+function updatePing(cm){
+  document.getElementById('ping-big').textContent=Math.round(cm);
+  var inches=(cm/2.54).toFixed(1);
+  document.getElementById('ping-inches').textContent=inches+' in';
+  document.getElementById('stat-ping').innerHTML=Math.round(cm)+'<span class="stat-unit">cm</span>';
+  var pct=Math.min(100,Math.max(0,(cm-2)/298*100));
+  var bar=document.getElementById('ping-bar');
+  bar.style.width=pct+'%';
+  var statusEl=document.getElementById('ping-status-text');
+  var rangeEl=document.getElementById('ping-range-label');
+  bar.className='ping-bar-fill';
+  if(cm>300||cm<2){
+    statusEl.textContent='Out of range';
+    rangeEl.textContent='Range: 2 – 300 cm';
+    bar.classList.add('danger');
+  } else if(cm<20){
+    statusEl.textContent='Very close!';
+    bar.classList.add('danger');
+    rangeEl.textContent='⚠ Obstacle nearby';
+  } else if(cm<60){
+    statusEl.textContent='Obstacle detected';
+    bar.classList.add('warn');
+    rangeEl.textContent='Caution range';
+  } else {
+    statusEl.textContent='Clear';
+    rangeEl.textContent='Range: 2 – 300 cm';
+  }
+}
+
+// ---- Init ----
+log('GUI initialized!','sys');
+log('Connect a Zybo WebSocket server to go live','sys');
+updateNav(0,0);
+</script>
